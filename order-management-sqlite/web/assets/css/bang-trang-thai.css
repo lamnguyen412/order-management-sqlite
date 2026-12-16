@@ -1,0 +1,289 @@
+.kanban-content {
+  padding: 28px;
+  max-width: 1800px;
+  margin: auto;
+}
+.kanban-content .page-heading {
+  margin-bottom: 22px;
+}
+.kanban-content h1 {
+  font-size: 27px;
+}
+.board-toolbar {
+  display: flex;
+  align-items: end;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+.board-toolbar label {
+  font-size: 11px;
+  color: #788592;
+  display: grid;
+  gap: 6px;
+}
+.search-box {
+  flex: 1;
+  min-width: 220px;
+}
+.board-toolbar input,
+.board-toolbar select {
+  border: 1px solid #dfe6ec;
+  background: #fff;
+  border-radius: 8px;
+  padding: 10px 12px;
+  font-size: 13px;
+  color: #35424e;
+}
+.board-toolbar button {
+  font-size: 13px;
+  min-height: 40px;
+}
+.kanban-board {
+  display: flex;
+  gap: 15px;
+  overflow-x: auto;
+  align-items: stretch;
+  padding: 3px 2px 20px;
+  min-height: 450px;
+  scrollbar-color: #bfcbd3 #edf1f4;
+}
+.kanban-column {
+  flex: 0 0 282px;
+  background: #edf1f5;
+  border: 2px solid transparent;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  transition:
+    border-color 0.15s,
+    background 0.15s;
+}
+.column-header {
+  padding: 17px 14px 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 4px solid var(--stage-color);
+  border-radius: 10px 10px 0 0;
+}
+.column-header h2 {
+  font-size: 13px;
+  font-weight: 700;
+  margin: 0;
+}
+.column-header span {
+  font-size: 11px;
+  background: #fff;
+  border-radius: 15px;
+  padding: 3px 9px;
+  color: #647382;
+}
+.column-body {
+  padding: 0 10px 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-height: 300px;
+  flex: 1;
+}
+.order-card {
+  background: #fff;
+  padding: 16px;
+  border: 1px solid #e5ebef;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px #19375108;
+  cursor: grab;
+}
+.order-card[draggable='false'] {
+  cursor: default;
+}
+.order-card.dragging {
+  opacity: 0.45;
+}
+.card-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 12px;
+  margin-bottom: 12px;
+}
+.card-title a {
+  font-weight: 800;
+  color: #007e87;
+}
+.drag-handle {
+  font-size: 17px;
+  color: #b9c3cb;
+}
+.card-customer {
+  font-size: 14px;
+  margin: 0 0 4px;
+  font-weight: 700;
+}
+.card-phone {
+  font-size: 11px;
+  color: #8a99a4;
+}
+.card-goods {
+  font-size: 12px;
+  color: #526575;
+  margin: 11px 0;
+  overflow-wrap: anywhere;
+}
+.card-location {
+  font-size: 11px;
+  line-height: 1.5;
+  color: #8a99a3;
+  min-height: 30px;
+}
+.card-bottom {
+  margin-top: 13px;
+  padding-top: 12px;
+  border-top: 1px solid #f0f2f5;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.card-bottom strong {
+  font-size: 13px;
+}
+.card-bottom small {
+  font-size: 10px;
+  color: #8c9aa5;
+}
+.move-card {
+  border: 0;
+  background: #fff3f2;
+  color: #cd343a;
+  border-radius: 6px;
+  padding: 7px 8px;
+  font-size: 10px;
+  font-weight: 700;
+}
+.card-date {
+  display: block;
+  font-size: 10px;
+  color: #a0abb3;
+  margin-top: 10px;
+}
+.empty-column {
+  text-align: center;
+  color: #99a8b3;
+  font-size: 12px;
+  padding: 35px 10px;
+  pointer-events: none;
+}
+.kanban-column.allowed {
+  border-color: #84caae;
+  background: #edf8f3;
+}
+.kanban-column.drop-hover {
+  border-color: #139464;
+  background: #dbf4e8;
+}
+.kanban-column.disallowed {
+  opacity: 0.5;
+}
+#feedback {
+  font-size: 13px;
+  color: #187453;
+}
+#feedback:not(:empty) {
+  padding: 10px 14px;
+  background: #eaf8f0;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+#feedback.error {
+  color: #b1393e;
+  background: #fff0f0;
+}
+dialog {
+  border: 0;
+  border-radius: 14px;
+  width: min(510px, 94vw);
+  padding: 24px;
+  box-shadow: 0 20px 90px #0a253a40;
+  max-height: 90vh;
+  overflow: auto;
+}
+dialog::backdrop {
+  background: #14233266;
+}
+#moveCode {
+  font-size: 13px;
+  color: #007e87;
+  margin-top: 12px;
+}
+dialog label {
+  display: block;
+  font-size: 12px;
+  color: #657481;
+  margin: 12px 0 6px;
+}
+dialog input,
+dialog select,
+dialog textarea {
+  width: 100%;
+  display: block;
+  border: 1px solid #dfe5ea;
+  border-radius: 8px;
+  padding: 10px;
+  font-size: 13px;
+  margin-top: 6px;
+}
+#moveHint {
+  font-size: 12px;
+  color: #8a6a3a;
+  margin: 10px 0;
+}
+#moveError {
+  color: #bf3037;
+  font-size: 12px;
+  margin-top: 12px;
+}
+button:disabled {
+  opacity: 0.5;
+  cursor: wait;
+}
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid #74b5d3;
+  outline-offset: 2px;
+}
+@media (max-width: 900px) {
+  .sidebar {
+    width: 185px;
+  }
+  .kanban-content {
+    padding: 20px;
+  }
+}
+@media (max-width: 650px) {
+  .sidebar {
+    width: auto;
+  }
+  .kanban-content {
+    padding: 14px;
+  }
+  .kanban-column {
+    flex-basis: 85vw;
+  }
+  .page-heading {
+    flex-wrap: wrap;
+  }
+  .kanban-content h1 {
+    font-size: 22px;
+  }
+  .search-box {
+    min-width: 100%;
+  }
+  .board-toolbar select {
+    min-width: 150px;
+  }
+  .topbar {
+    padding: 0 15px;
+  }
+}

@@ -1,0 +1,229 @@
+/* Keep the Đơn Hàng 360 palette while using Bootstrap's component rhythm. */
+:root {
+  --bs-border-color: #e2e8ee;
+  --bs-border-radius: 0.625rem;
+  --bs-border-radius-lg: 0.875rem;
+  --bs-focus-ring-color: rgba(226, 43, 66, 0.2);
+}
+html {
+  overflow-y: scroll;
+  scrollbar-gutter: stable;
+}
+
+.app-shell > .sidebar {
+  position: sticky;
+  top: 0;
+  align-self: flex-start;
+  height: 100vh;
+  overflow-y: auto;
+  width: 230px;
+  min-width: 230px;
+  flex: 0 0 230px;
+  padding: 27px 17px;
+}
+.app-shell > .sidebar .brand {
+  gap: 10px;
+  letter-spacing: 0;
+}
+.app-shell > .sidebar .brand > span:last-child {
+  min-width: 0;
+  line-height: 1.25;
+}
+.app-shell > .sidebar .brand small {
+  letter-spacing: 0.15px;
+  white-space: nowrap;
+}
+.app-shell > .sidebar .brand small .brand-accent {
+  color: var(--red);
+}
+.side-nav.nav-pills {
+  display: flex;
+  gap: 0.4rem;
+}
+.side-nav.nav-pills .nav-link {
+  width: 100%;
+  text-align: left;
+  border: 0;
+  border-left: 3px solid transparent;
+  border-radius: var(--bs-border-radius);
+  color: #66717e;
+  background: transparent;
+}
+.side-nav.nav-pills .nav-link:hover {
+  color: var(--red);
+  background: #fff1f0;
+}
+.side-nav.nav-pills .nav-link.active {
+  color: var(--red);
+  background: #fff1f0;
+  border-left: 3px solid var(--red);
+}
+@media (min-width: 651px) {
+  .side-nav.nav-pills > :nth-child(5),
+  .side-nav.nav-pills > :nth-child(8) {
+    min-height: 69.375px;
+  }
+}
+
+.page-heading h1 {
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+.page-heading p {
+  color: var(--bs-secondary-color);
+}
+.panel,
+.order-card.card {
+  border: 1px solid var(--bs-border-color);
+  border-radius: var(--bs-border-radius-lg);
+  box-shadow: var(--bs-box-shadow-sm);
+}
+.ops-panel.card {
+  overflow: hidden;
+}
+.btn {
+  border-radius: var(--bs-border-radius);
+}
+.attention-shortcut {
+  padding: 10px 18px;
+  font-size: 13px;
+}
+.btn-create:focus-visible,
+.form-control:focus,
+.form-select:focus {
+  border-color: #eb7681;
+  box-shadow: 0 0 0 0.25rem var(--bs-focus-ring-color);
+}
+
+/* Dashboard controls and order list. */
+.filter-bar input:not([type='checkbox']) {
+  border: 1px solid var(--bs-border-color);
+  border-radius: var(--bs-border-radius);
+  background-color: var(--bs-body-bg);
+  color: var(--bs-body-color);
+}
+.filter-bar .form-select {
+  border-color: var(--bs-border-color);
+  border-radius: var(--bs-border-radius);
+}
+.summary-strip {
+  display: flex;
+  border: 0;
+  background: transparent;
+}
+.summary-strip .col {
+  border: 0;
+}
+.summary-strip .card {
+  padding: 0;
+  border: 1px solid var(--bs-border-color);
+  background: #fff;
+  color: #56616c;
+}
+.summary-strip .card-body {
+  padding: 1rem 0.5rem;
+}
+.chart-panel {
+  border-color: var(--bs-border-color);
+  border-radius: var(--bs-border-radius-lg);
+}
+.operation-table.table-hover tbody tr:hover > * {
+  --bs-table-bg-state: #f2f7fa;
+}
+.stage-pill {
+  border-radius: var(--bs-border-radius-pill);
+  font-weight: 600;
+}
+
+/* Kanban toolbar. */
+.board-toolbar .form-control,
+.board-toolbar .form-select {
+  min-height: 40px;
+  border-color: var(--bs-border-color);
+}
+.kanban-board {
+  height: clamp(500px, 68vh, 780px);
+  min-height: 0;
+  overflow-y: hidden;
+}
+.kanban-column {
+  background: var(--bs-tertiary-bg);
+  border-radius: var(--bs-border-radius-lg);
+}
+.kanban-column {
+  height: 100%;
+  min-height: 0;
+}
+.kanban-column .column-body {
+  min-height: 0;
+  overflow-y: auto;
+}
+.kanban-column .order-card {
+  flex: 0 0 auto;
+}
+.order-card.card {
+  background: var(--bs-body-bg);
+}
+.order-card.card:focus-visible {
+  outline: 3px solid #74b5d3;
+  outline-offset: 2px;
+}
+#moveDialog .form-control,
+#moveDialog .form-select {
+  border-color: var(--bs-border-color);
+}
+
+/* Tracking panels share the same card and form treatment. */
+.tracking-wrap .search-panel.card {
+  border-top: 3px solid var(--red);
+}
+.tracking-wrap .match-card:hover {
+  background: var(--bs-tertiary-bg);
+}
+.tracking-wrap .shipment-info div {
+  border-color: var(--bs-border-color);
+}
+
+@media (min-width: 651px) and (max-width: 1000px) {
+  .app-shell > .sidebar {
+    width: 200px;
+    min-width: 200px;
+    flex-basis: 200px;
+  }
+}
+
+@media (max-width: 650px) {
+  .app-shell > .sidebar {
+    position: static;
+    align-self: auto;
+    height: auto;
+    overflow: visible;
+    width: 100%;
+    min-width: 0;
+    flex-basis: auto;
+    padding: 13px;
+    border-right: 0;
+    border-bottom: 1px solid var(--bs-border-color);
+  }
+  .app-shell > .sidebar .brand {
+    margin: 0 0 12px;
+  }
+  .summary-strip {
+    border-radius: var(--bs-border-radius);
+  }
+  .side-nav.nav-pills {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.4rem;
+    overflow: visible;
+  }
+  .side-nav a,
+  .side-nav .nav-create {
+    width: 100%;
+    padding: 0.65rem 0.7rem;
+    font-size: 0.75rem;
+    line-height: 1.3;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+}

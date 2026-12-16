@@ -1,0 +1,93 @@
+.revenue-wrap {
+  max-width: 1500px;
+}
+.year-filter {
+  min-width: 145px;
+}
+.stat-card {
+  border-radius: 0.9rem;
+}
+.stat-card .card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  padding: 1.3rem;
+}
+.stat-card strong {
+  font-size: clamp(1.45rem, 2.1vw, 2rem);
+  color: #253541;
+  line-height: 1.25;
+}
+.stat-card small {
+  color: #8a96a3;
+}
+.monthly-chart {
+  min-height: 310px;
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  align-items: end;
+  gap: 0.5rem;
+  padding: 1.8rem 0.25rem 0.2rem;
+}
+.month-item {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.7rem;
+  color: #778491;
+}
+.month-value {
+  min-height: 1rem;
+  white-space: nowrap;
+  font-size: 0.65rem;
+}
+.month-track {
+  height: 215px;
+  width: min(100%, 48px);
+  display: flex;
+  align-items: end;
+  background: #f1f4f7;
+  border-radius: 0.5rem 0.5rem 0 0;
+  overflow: hidden;
+}
+.month-bar {
+  width: 100%;
+  background: linear-gradient(180deg, #ed5b62, #c92543);
+  border-radius: 0.5rem 0.5rem 0 0;
+}
+.month-label {
+  font-weight: 700;
+}
+.cod-total {
+  display: block;
+  font-size: 1.8rem;
+  color: #187f66;
+  margin: 1.1rem 0;
+}
+.top-goods .list-group-item {
+  padding-inline: 0;
+}
+.goods-name {
+  overflow-wrap: anywhere;
+}
+@media (max-width: 650px) {
+  .revenue-wrap .page-heading {
+    display: block;
+  }
+  .year-filter {
+    margin-top: 1rem;
+    max-width: 180px;
+  }
+  .monthly-chart {
+    gap: 0.2rem;
+    min-height: 240px;
+  }
+  .month-track {
+    height: 155px;
+  }
+  .month-value {
+    display: none;
+  }
+}

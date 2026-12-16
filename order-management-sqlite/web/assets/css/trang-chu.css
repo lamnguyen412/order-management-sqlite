@@ -1,0 +1,170 @@
+.home-wrap {
+  max-width: 1500px;
+}
+.home-hero {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  min-height: 255px;
+  padding: clamp(1.5rem, 3vw, 3rem);
+  margin-bottom: 2rem;
+  border-radius: 1.1rem;
+  color: #fff;
+  background: linear-gradient(115deg, #9e1b34 0%, #d82f45 52%, #f46761 100%);
+  box-shadow: 0 16px 35px rgba(150, 32, 60, 0.16);
+}
+.home-hero::after {
+  content: '';
+  position: absolute;
+  width: 270px;
+  height: 270px;
+  right: 5%;
+  bottom: -145px;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-radius: 50%;
+}
+.home-hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 650px;
+}
+.home-eyebrow {
+  display: block;
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  opacity: 0.78;
+  margin-bottom: 0.8rem;
+}
+.home-hero h1 {
+  font-size: clamp(1.8rem, 3vw, 2.7rem);
+  line-height: 1.15;
+  font-weight: 800;
+  margin-bottom: 0.8rem;
+}
+.home-hero p {
+  color: rgba(255, 255, 255, 0.86);
+  max-width: 550px;
+  margin-bottom: 1.4rem;
+}
+.home-hero-mark {
+  position: absolute;
+  right: 10%;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 12rem;
+  font-weight: 900;
+  line-height: 1;
+  opacity: 0.1;
+}
+.home-stat,
+.quick-card,
+.recent-card {
+  border-radius: 0.9rem;
+}
+.home-stat .card-body {
+  padding: 1.25rem;
+}
+.home-stat p {
+  margin: 0.75rem 0 0.2rem;
+  font-size: 0.8rem;
+  color: #768492;
+}
+.home-stat strong {
+  font-size: clamp(1.5rem, 2.2vw, 2rem);
+  line-height: 1.2;
+  color: #243342;
+}
+.stat-icon {
+  display: inline-grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 0.65rem;
+  font-size: 1.1rem;
+  font-weight: 800;
+}
+.stat-all {
+  background: #e7f1fb;
+  color: #3182bc;
+}
+.stat-active {
+  background: #e5f7f3;
+  color: #15987b;
+}
+.stat-done {
+  background: #e8f7e9;
+  color: #269554;
+}
+.stat-attention {
+  background: #fff1e5;
+  color: #d68431;
+}
+.quick-card {
+  color: #243342;
+  transition: box-shadow 0.15s ease;
+}
+.quick-card:hover,
+.quick-card:focus-visible {
+  color: #243342;
+  box-shadow: 0 12px 28px rgba(22, 42, 64, 0.12) !important;
+}
+.quick-card .card-body {
+  padding: 1.35rem;
+}
+.quick-icon {
+  display: inline-grid;
+  place-items: center;
+  width: 37px;
+  height: 37px;
+  border-radius: 0.65rem;
+  background: #fff0f2;
+  color: #ca334b;
+  font-weight: 800;
+  margin-bottom: 1.2rem;
+}
+.quick-card h3 {
+  font-size: 0.95rem;
+  font-weight: 700;
+  margin-bottom: 0.35rem;
+}
+.quick-card p {
+  color: #84909b;
+  font-size: 0.78rem;
+  min-height: 2.4rem;
+  margin-bottom: 0.7rem;
+}
+.quick-arrow,
+.home-code {
+  color: #b72943;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+.recent-card .card-body {
+  padding: 1.4rem;
+}
+.recent-card .table {
+  font-size: 0.82rem;
+}
+.recent-card .table th {
+  color: #7d8a97;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+.home-stage {
+  font-size: 0.68rem;
+}
+@media (max-width: 650px) {
+  .home-hero {
+    min-height: 235px;
+  }
+  .home-hero-mark {
+    right: -5%;
+    font-size: 8rem;
+  }
+  .quick-card p {
+    min-height: 0;
+  }
+}

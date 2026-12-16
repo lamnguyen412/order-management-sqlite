@@ -1,0 +1,62 @@
+/* Self-hosted Vietnamese typeface: consistent glyphs without a font CDN. */
+@font-face {
+  font-family: 'Be Vietnam Pro';
+  src: url('../fonts/BeVietnamPro-Regular.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Be Vietnam Pro';
+  src: url('../fonts/BeVietnamPro-SemiBold.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Be Vietnam Pro';
+  src: url('../fonts/BeVietnamPro-Bold.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Be Vietnam Pro';
+  src: url('../fonts/BeVietnamPro-ExtraBold.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+}
+
+:root {
+  --donhang360-font: 'Be Vietnam Pro', 'Segoe UI', Tahoma, Arial, sans-serif;
+  --bs-body-font-family: var(--donhang360-font);
+}
+html,
+body,
+button,
+input,
+select,
+textarea {
+  font-family: var(--donhang360-font);
+}
+body {
+  line-height: 1.55;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--donhang360-font);
+  line-height: 1.4;
+}
+.home-hero h1 {
+  line-height: 1.38;
+}
+.home-eyebrow,
+.eyebrow {
+  line-height: 1.6;
+  letter-spacing: 0.08em;
+}
